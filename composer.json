@@ -1,0 +1,31 @@
+{
+    "name": "xeronce/shadhinpay-gateway-laravel",
+    "description": "Receive Payments with new era gateway tool",
+    "type": "library",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Tazim Hossain",
+            "email": "tazim@xeronce.com"
+        }
+    ],
+    "require": {
+        "php": ">=7.4",
+        "illuminate/support": "^8.0|^9.0|^10.0|^11.0|^12.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "Xeronce\\ShadhinpayGateway\\": "src/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Xeronce\\ShadhinpayGateway\\ShadhinpayGatewayServiceProvider"
+            ],
+            "aliases": {
+                "ShadhinpayGateway": "Xeronce\\ShadhinpayGateway\\Facades\\ShadhinpayGateway"
+            }
+        }
+    }
+}
